@@ -76,3 +76,14 @@
     revealItems.forEach((item) => observer.observe(item));
   }
 })();
+
+// Load the Wajo website chat widget once on every page using this shared script.
+(() => {
+  const widgetId = "a69ec34a-e8ea-446f-9461-e1df8501f06e";
+  if (document.querySelector('script[data-wajo-widget="' + widgetId + '"]')) return;
+  const widgetScript = document.createElement("script");
+  widgetScript.defer = true;
+  widgetScript.src = "https://wajo.ai/widget/loader.js";
+  widgetScript.dataset.wajoWidget = widgetId;
+  document.body.appendChild(widgetScript);
+})();
