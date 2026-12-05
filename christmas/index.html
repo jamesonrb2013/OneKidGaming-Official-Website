@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#10251f">
 <meta name="description" content="A little Christmas cheer from everyone at OneKidGaming. Merry Christmas!">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://onekidgaming.com/christmas">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Merry Christmas from OneKidGaming">
 <meta property="og:description" content="Wishing our wonderful OKG community a Christmas filled with joy, cheer, games, friendship, and festive magic.">
 <link rel="canonical" href="https://onekidgaming.com/christmas">
@@ -32,7 +34,7 @@ footer{position:relative;z-index:2;text-align:center;padding:0 20px 35px;color:#
 <header class="top"><a class="brand" href="/" style="color:inherit;text-decoration:none">ONEKID<span>GAMING</span></a><a class="back" href="/">← Back to OKG</a></header>
 <main>
 <section class="hero">
-<div class="eyebrow">✧ A little holiday magic from OKG ✧</div>
+<div class="eyebrow">✧ OneKidGaming · Christmas 2026 ✧</div>
 <div class="tree" aria-hidden="true">🎄</div>
 <h1>Merry <span>Christmas!</span></h1>
 <p class="intro">From our OKG family to yours, we hope your Christmas is filled with big smiles, happy moments, cozy memories, and a whole lot of holiday cheer!</p>
@@ -48,7 +50,7 @@ footer{position:relative;z-index:2;text-align:center;padding:0 20px 35px;color:#
 <div class="wish"><b>🎮</b><span>Games, fun, and friendly wins</span></div>
 <div class="wish"><b>❤️</b><span>Kindness, friendship, and cheer</span></div>
 </section>
-<div class="actions"><button class="btn primary" id="wishBtn" type="button">🎄 Send a little Christmas cheer</button><a class="btn secondary" href="https://discord.gg/nePR9dnuYm" target="_blank" rel="noopener noreferrer">Visit the OKG Community ↗</a></div>
+<div class="actions"><button class="btn primary" id="wishBtn" type="button">🎄 Send a little Christmas cheer</button><a class="btn secondary" href="https://discord.gg/nePR9dnuYm" target="_blank" rel="noopener noreferrer">Visit the OKG Community ↗</a><button class="btn secondary" id="shareBtn" type="button">↗ Share this greeting</button></div>
 <div class="toast" id="toast" aria-live="polite"></div>
 </main>
 <footer><div class="gift" aria-hidden="true">🎁</div><div>ONEKIDGAMING · MADE WITH HOLIDAY CHEER</div><div style="margin-top:7px">© 2026 OneKidGaming. Have a magical Christmas!</div></footer>
@@ -58,6 +60,8 @@ footer{position:relative;z-index:2;text-align:center;padding:0 20px 35px;color:#
  for(let i=0;i<34;i++){const f=document.createElement('span');f.className='flake';f.textContent=i%4===0?'✦':'❄';f.style.left=(Math.random()*100)+'%';f.style.fontSize=(9+Math.random()*13)+'px';f.style.animationDuration=(9+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';snow.appendChild(f)}
  const btn=document.getElementById('wishBtn'),toast=document.getElementById('toast');
  btn.addEventListener('click',()=>{toast.textContent='✨ Sending warm Christmas wishes to the whole OKG community! ✨';btn.textContent='💚 Christmas cheer sent!';});
+ const share=document.getElementById('shareBtn');
+ share.addEventListener('click',async()=>{const data={title:'Merry Christmas from OneKidGaming',text:'A little Christmas cheer from the OKG Staff Team! 💚',url:'https://onekidgaming.com/christmas'};try{if(navigator.share){await navigator.share(data);toast.textContent='🎄 Thanks for sharing some OKG Christmas cheer!';}else if(navigator.clipboard){await navigator.clipboard.writeText(data.url);toast.textContent='🔗 Christmas page link copied!';}else{toast.textContent='Share this page: https://onekidgaming.com/christmas';}}catch(e){if(e.name!=='AbortError')toast.textContent='Share this page: https://onekidgaming.com/christmas';}});
 })();
 </script>
 </body>
