@@ -18,3 +18,26 @@ a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.
 @media(max-width:900px){.links{gap:14px}.links a{font-size:11px}.foot-grid{grid-template-columns:1fr 1fr}.hero-grid{gap:20px}.core{width:150px}}
 @media(max-width:720px){.container{width:min(var(--max),calc(100% - 36px))}.nav{height:68px}.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;padding:12px 22px 22px;background:rgba(7,12,21,.98);flex-direction:column;gap:0;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:13px 0;border-bottom:1px solid #ffffff10;font-size:14px}.nav-right{margin-left:auto}.hero{padding:66px 0 42px}.hero-grid{grid-template-columns:1fr;gap:6px}.hero h1{font-size:clamp(45px,12vw,66px);letter-spacing:-2.9px}.lead{font-size:15px}.art{min-height:300px}.orbit{width:290px}.core{width:128px}.float.one{right:0}.float.two{left:0}.section{padding:57px 0}.section-head{display:block}.section-head>.btn{margin-top:12px}.grid{grid-template-columns:1fr}.feature{display:block;padding:27px}.feature .btn{margin-top:12px}.page-hero{padding:56px 0 26px}.content{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr;gap:24px}.foot-bottom{display:block}.legal{margin-top:10px}}
 @media(max-width:420px){.brand{font-size:13px}.brand-mark{width:35px;height:35px}.nav-right>.secondary{display:none}.actions .btn{width:100%}.foot-grid{grid-template-columns:1fr 1fr}}
+
+
+/* OKG Christmas 2026 sitewide theme */
+:root{--bg:#07130f;--surface:#0c1d16;--surface-2:#12271d;--line:rgba(222,190,116,.19);--text:#f7f8ef;--muted:#b5c4b8;--blue:#d6b66e;--cyan:#b9d9b8;--violet:#a6c9a9}
+body{background:radial-gradient(ellipse at 78% -8%,rgba(35,104,62,.24),transparent 36%),radial-gradient(ellipse at 4% 34%,rgba(164,40,48,.10),transparent 30%),var(--bg)}
+body:before{opacity:.12;background-image:radial-gradient(rgba(255,255,255,.8) .8px,transparent .8px),radial-gradient(rgba(225,190,112,.7) .7px,transparent .7px);background-size:47px 47px,91px 91px}
+.notice{background:linear-gradient(90deg,#173c2a,#244b32 50%,#54252a);color:#fff2d1;border-bottom:1px solid #e2c37b55}.notice a{color:#ffe09a}
+.site-header{background:rgba(5,19,13,.88);border-bottom:1px solid rgba(220,190,118,.28);box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.site-header:before{content:"";display:block;height:3px;background:repeating-linear-gradient(90deg,#c84b4b 0 12px,#e6c36f 12px 24px,#397b4d 24px 36px,#e6c36f 36px 48px);opacity:.9}
+.brand-mark{border-color:#d8bd78;background:linear-gradient(145deg,#244a32,#10251a);color:#f5d98d;box-shadow:0 0 24px rgba(226,190,105,.16)}.brand b{color:#a8d6a7}
+.links a:hover,.links a[aria-current=page]{color:#f3d58c}
+.btn.primary{background:linear-gradient(110deg,#e4c77d,#f2dfaa);color:#1b2b1d;box-shadow:0 9px 28px rgba(204,167,83,.18)}.btn.primary:hover{box-shadow:0 13px 34px rgba(204,167,83,.28)}
+.btn.secondary{border-color:#45624c;background:rgba(17,39,28,.86);color:#f0f5e9}.btn.secondary:hover{border-color:#d2b66f;background:#1a3927}
+.eyebrow,.kicker{color:#d9c17e}.eyebrow{border-color:rgba(217,193,126,.3);background:rgba(43,77,48,.38)}.eyebrow:before{background:#d8c47c;box-shadow:0 0 12px #d8c47c}
+.gradient{background:linear-gradient(100deg,#fff8e7 4%,#e5cf8b 48%,#a9d6a9 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card,.feature,.content,.callout{border-color:rgba(220,190,118,.2)}.footer{border-top-color:rgba(220,190,118,.22)}
+.footer:before{content:"✦  MERRY CHRISTMAS FROM ONEKIDGAMING  ✦";display:block;text-align:center;padding:18px 12px 0;color:#d8c17d;font-size:10px;font-weight:800;letter-spacing:2.4px}
+.christmas-site-ribbon{position:relative;z-index:49;padding:7px 14px;text-align:center;background:linear-gradient(90deg,#173b29,#244b32,#56262c);color:#f9edcf;font-size:11px;letter-spacing:.35px;border-bottom:1px solid #d9bd7655}
+.christmas-site-ribbon a{color:#f6d88e;font-weight:800;text-decoration:underline;text-underline-offset:3px}.christmas-site-ribbon .sparkle{padding:0 7px;color:#e5c97d}
+.christmas-snow{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}.christmas-snow i{position:absolute;top:-14px;color:#fff;opacity:.58;font-style:normal;text-shadow:0 0 8px #fff;animation:okgSnowfall linear infinite}
+@keyframes okgSnowfall{to{transform:translate3d(24px,110vh,0) rotate(220deg)}}
+@media(max-width:720px){.christmas-site-ribbon{font-size:10px;padding:8px 10px}.footer:before{font-size:9px;letter-spacing:1.5px}}
+@media(prefers-reduced-motion:reduce){.christmas-snow{display:none}.christmas-snow i{animation:none}}
