@@ -41,3 +41,5 @@ body:before{opacity:.12;background-image:radial-gradient(rgba(255,255,255,.8) .8
 @keyframes okgSnowfall{to{transform:translate3d(24px,110vh,0) rotate(220deg)}}
 @media(max-width:720px){.christmas-site-ribbon{font-size:10px;padding:8px 10px}.footer:before{font-size:9px;letter-spacing:1.5px}}
 @media(prefers-reduced-motion:reduce){.christmas-snow{display:none}.christmas-snow i{animation:none}}
+
+/* Refined Christmas styling for the universal error experience */
