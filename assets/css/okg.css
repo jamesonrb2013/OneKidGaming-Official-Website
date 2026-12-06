@@ -43,3 +43,11 @@ body:before{opacity:.12;background-image:radial-gradient(rgba(255,255,255,.8) .8
 @media(prefers-reduced-motion:reduce){.christmas-snow{display:none}.christmas-snow i{animation:none}}
 
 /* Refined Christmas styling for the universal error experience */
+
+/* OKG Christmas 2026 — unified sitewide polish */
+:root{--bg:#07140f;--surface:#0d2118;--surface-2:#14291f;--line:rgba(222,190,116,.2);--blue:#dfbd72;--cyan:#a9d6a9;--violet:#b94d58}
+body{background:radial-gradient(ellipse at 80% 0%,rgba(39,111,67,.16),transparent 38%),radial-gradient(ellipse at 8% 78%,rgba(164,48,57,.09),transparent 38%),var(--bg)}
+.notice{background:linear-gradient(90deg,#173b29,#244b32,#56262c);color:#f8edcf;border-bottom-color:#d9bd7655}
+.card,.feature,.content,.callout{background-color:rgba(14,33,24,.72);border-color:rgba(220,190,118,.22)}
+.section-title,.page-hero h1{color:#f7f5e9}
+:focus-visible{outline-color:#dfbd72}
