@@ -70,7 +70,9 @@ h2{margin:7px 0 11px;font-size:14px;letter-spacing:-.01em}.results{display:grid;
   {title:"Careers",url:"https://apply.onekidgaming.com/",description:"Explore public opportunities to join OKG"}
  ];
  const input=document.getElementById("query"),message=document.getElementById("message"),results=document.getElementById("results");
- const initial=location.pathname.split("/").filter(Boolean).join(" ").replaceAll("-"," ").replaceAll("_"," ");
+ const originalPath=location.pathname;
+ const initial=originalPath.split("/").filter(Boolean).join(" ").replaceAll("-"," ").replaceAll("_"," ");
+ if(!/^\\/404(?:\\/|\\.html?$)/.test(originalPath))history.replaceState({},"","/404/?search="+encodeURIComponent(initial||originalPath));
  input.value=initial;
  if(initial)message.textContent="We couldn’t find that address. It may have moved, been renamed, or never existed. Search the public OKG pages below.";
  function render(){
