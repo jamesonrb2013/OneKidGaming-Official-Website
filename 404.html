@@ -58,8 +58,8 @@ h2{margin:26px 0 11px;font-size:16px}.results{display:grid;gap:8px}.result{displ
  query.value=original;
  if(original)message.textContent='We could not find “'+original+'”. The address may be incorrect, the page may have moved, or it may no longer exist.';
  function render(){
-  const term=query.value.trim().toLowerCase().replace(/[-_]+/g," ");
-  const words=term.split(/\\s+/).filter(Boolean);
+  const term=query.value.trim().toLowerCase().replaceAll("-"," ").replaceAll("_"," ");
+  const words=term.split(" ").filter(Boolean);
   const ranked=pages.map(page=>{const text=(page.title+" "+page.url+" "+page.description).toLowerCase();const score=!term?0:text.includes(term)?0:words.some(word=>text.includes(word))?1:5;return {...page,score}}).sort((a,b)=>a.score-b.score).slice(0,5);
   results.innerHTML=ranked.map(page=>'<a class="result" href="'+page.url+'"><span><b>'+page.title+'</b><small>'+page.description+'</small></span><span aria-hidden="true">↗</span></a>').join("");
  }
