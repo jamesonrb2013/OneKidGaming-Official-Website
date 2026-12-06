@@ -71,8 +71,9 @@ h2{margin:7px 0 11px;font-size:14px;letter-spacing:-.01em}.results{display:grid;
  ];
  const input=document.getElementById("query"),message=document.getElementById("message"),results=document.getElementById("results");
  const originalPath=location.pathname;
- const initial=originalPath.split("/").filter(Boolean).join(" ").replaceAll("-"," ").replaceAll("_"," ");
- if(!(originalPath==="/404"||originalPath==="/404.html"||originalPath.startsWith("/404/")))history.replaceState({},"","/404/?search="+encodeURIComponent(initial||originalPath));
+ const isErrorRoute=originalPath==="/404"||originalPath==="/404.html"||originalPath.startsWith("/404/");
+ const initial=isErrorRoute?(new URLSearchParams(location.search).get("search")||""):originalPath.split("/").filter(Boolean).join(" ").replaceAll("-"," ").replaceAll("_"," ");
+ if(!isErrorRoute)history.replaceState({},"","/404/?search="+encodeURIComponent(initial||originalPath));
  input.value=initial;
  if(initial)message.textContent="We couldn’t find that address. It may have moved, been renamed, or never existed. Search the public OKG pages below.";
  function render(){
