@@ -1,153 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10251f">
-  <meta name="description" content="Page not found. Return to OneKidGaming and get back in the game.">
-  <meta property="og:title" content="Page Not Found | OneKidGaming">
-  <meta property="og:description" content="Looks like you took a wrong turn in the game.">
-  <title>404 — Page Not Found | OneKidGaming</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #071710;
-      --panel: rgba(15, 43, 29, .88);
-      --text: #f4f7ff;
-      --muted: #a7b1c8;
-      --cyan: #e6ca7b;
-      --purple: #34754a;
-    }
-    * { box-sizing: border-box; }
-    html { min-height: 100%; }
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      overflow-x: hidden;
-      padding: 28px 18px;
-      color: var(--text);
-      background:
-        radial-gradient(ellipse at 18% 18%, rgba(85,230,255,.13), transparent 38%),
-        radial-gradient(ellipse at 82% 78%, rgba(155,123,255,.16), transparent 42%),
-        linear-gradient(145deg, #080b14 0%, #0c1222 52%, #090b16 100%);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      opacity: .19;
-      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-      background-size: 42px 42px;
-      mask-image: linear-gradient(to bottom, black, transparent 90%);
-    }
-    .card {
-      position: relative;
-      width: min(100%, 700px);
-      padding: clamp(30px, 7vw, 66px) clamp(22px, 7vw, 66px);
-      text-align: center;
-      border: 1px solid rgba(226, 198, 125, .3);
-      border-radius: 26px;
-      background: var(--panel);
-      box-shadow: 0 28px 100px rgba(0,0,0,.42), inset 0 1px rgba(255,255,255,.055);
-      backdrop-filter: blur(14px);
-      animation: rise .65s ease-out both;
-    }
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 36px;
-      color: #eaf5ff;
-      font-size: 14px;
-      font-weight: 800;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-    .brand-mark {
-      display: grid;
-      width: 30px;
-      height: 30px;
-      place-items: center;
-      border: 1px solid rgba(85,230,255,.6);
-      border-radius: 9px;
-      color: var(--cyan);
-      box-shadow: 0 0 22px rgba(85,230,255,.17);
-      font-size: 17px;
-    }
-    .code {
-      margin: 0;
-      color: var(--cyan);
-      font-size: clamp(88px, 23vw, 154px);
-      font-weight: 950;
-      line-height: .9;
-      letter-spacing: -.085em;
-      text-shadow: 0 0 34px rgba(85,230,255,.22);
-    }
-    h1 {
-      margin: 24px 0 12px;
-      font-size: clamp(28px, 6vw, 42px);
-      line-height: 1.12;
-      letter-spacing: -.04em;
-    }
-    .message {
-      max-width: 470px;
-      margin: 0 auto;
-      color: var(--muted);
-      font-size: clamp(15px, 2.5vw, 17px);
-      line-height: 1.7;
-    }
-    .actions { margin-top: 32px; }
-    .home {
-      display: inline-flex;
-      min-height: 54px;
-      align-items: center;
-      justify-content: center;
-      gap: 11px;
-      padding: 0 25px;
-      border: 0;
-      border-radius: 13px;
-      color: #06101a;
-      background: linear-gradient(100deg, #e6ca7b, #fff0bd);
-      box-shadow: 0 9px 30px rgba(85,230,255,.2);
-      font-size: 15px;
-      font-weight: 850;
-      text-decoration: none;
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .home:hover { transform: translateY(-3px); box-shadow: 0 13px 36px rgba(85,230,255,.3); }
-    .home:focus-visible { outline: 3px solid white; outline-offset: 4px; }
-    .hint {
-      margin: 25px 0 0;
-      color: #77839e;
-      font-size: 12px;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-    @media (max-width: 480px) {
-      .card { border-radius: 20px; }
-      .brand { margin-bottom: 30px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071710">
+<meta name="description" content="We couldn't find that OneKidGaming page. Search for what you need or explore suggested destinations.">
+<meta property="og:title" content="Page Not Found | OneKidGaming">
+<meta property="og:description" content="Find your way around OneKidGaming.">
+<title>404 — Page Not Found | OneKidGaming</title>
+<style>
+:root{color-scheme:dark;--bg:#071710;--panel:#10251feF;--text:#f4f7ff;--muted:#a7b1c8;--gold:#e6ca7b;--green:#34754a}
+*{box-sizing:border-box}html{min-height:100%}body{min-height:100vh;margin:0;display:grid;place-items:center;padding:28px 18px;color:var(--text);background:radial-gradient(ellipse at 15% 12%,#2d805333,transparent 40%),radial-gradient(ellipse at 90% 85%,#c49a4820,transparent 40%),linear-gradient(145deg,#080b14,#0c1c17 60%,#090b16);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 90%)}
+.card{position:relative;width:min(100%,720px);padding:clamp(28px,6vw,58px);border:1px solid #e6ca7b44;border-radius:26px;background:var(--panel);box-shadow:0 28px 100px #0008;backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:30px;font-size:13px;font-weight:900;letter-spacing:.15em}.mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #e6ca7b77;border-radius:12px;color:var(--gold);font-size:17px}
+.code{margin:0;color:var(--gold);font-size:clamp(84px,20vw,142px);font-weight:950;line-height:.86;letter-spacing:-.09em;text-shadow:0 0 34px #e6ca7b30}
+.kicker{display:block;margin-top:22px;color:var(--gold);font-size:10px;font-weight:900;letter-spacing:.2em}
+h1{margin:10px 0;font-size:clamp(27px,6vw,40px);line-height:1.12;letter-spacing:-.045em}.message{max-width:560px;color:var(--muted);font-size:15px;line-height:1.75}
+.search{margin:26px 0}.search label{display:block;margin-bottom:9px;font-size:12px;font-weight:800}.search-row{display:flex;gap:9px}.search input{flex:1;min-width:0;padding:14px;border:1px solid #ffffff30;border-radius:11px;background:#071710;color:#fff;font:inherit}.search button,.home{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 19px;border:0;border-radius:11px;background:linear-gradient(100deg,#e6ca7b,#fff0bd);color:#10170f;font-weight:900;text-decoration:none;cursor:pointer}
+h2{margin:26px 0 11px;font-size:16px}.results{display:grid;gap:8px}.result{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 15px;border:1px solid #ffffff20;border-radius:11px;background:#ffffff08;text-decoration:none}.result:hover{border-color:#e6ca7b88;background:#ffffff12}.result b,.result small{display:block}.result b{font-size:13px}.result small{margin-top:4px;color:var(--muted);font-size:11px}.result>span:last-child{color:var(--gold)}
+.home{margin-top:24px}.hint{margin:22px 0 0;color:#829488;font-size:11px;letter-spacing:.06em}
+@media(max-width:520px){.search-row{flex-direction:column}.search button{width:100%}.card{border-radius:20px}}
+@media(prefers-reduced-motion:no-preference){.card{animation:rise .5s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+</style>
 </head>
 <body>
-  <main class="card">
-    <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span> OneKidGaming</div>
-    <p class="code" aria-label="Error 404">404</p>
-    <div style="color:#e6ca7b;font-size:12px;font-weight:800;letter-spacing:.2em;margin-bottom:12px">✦ OKG CHRISTMAS 2026 ✦</div>\n      <h1>Page Not Found</h1>
-    <p class="message">Looks like you took a wrong turn in the game! The page you're looking for may have moved, been removed, or never existed.</p>
-    <p style="margin-top:14px"><a href="/christmas" style="color:#e6ca7b;text-decoration:underline;text-underline-offset:4px">Visit our Christmas celebration 🎄</a></p>\n    <div class="actions">
-      <a class="home" href="https://onekidgaming.com/">Back to OneKidGaming <span aria-hidden="true">↗</span></a>
-    </div>
-    <p class="hint">Your next adventure starts at home base.</p>
-  </main>
-  <script defer src="https://wajo.ai/widget/loader.js" data-wajo-widget="a69ec34a-e8ea-446f-9461-e1df8501f06e"></script>
-</body>
-</html>
+<main class="card">
+ <div class="brand"><span class="mark" aria-hidden="true">✦</span><span>ONEKIDGAMING</span></div>
+ <p class="code" aria-label="Error 404">404</p>
+ <span class="kicker">PAGE NOT AVAILABLE</span>
+ <h1>We couldn’t find this page.</h1>
+ <p class="message" id="message">The page may have moved, been removed, or never existed. Let’s help you find what you were looking for.</p>
+ <div class="search"><label for="query">Search OneKidGaming</label><div class="search-row"><input id="query" type="search" placeholder="What were you looking for?"><button id="search-button" type="button">Search</button></div></div>
+ <h2>Did you mean one of these?</h2>
+ <div class="results" id="results"></div>
+ <a class="home" href="https://onekidgaming.com/">← Back to Home</a>
+ <p class="hint">One community. Many possibilities. Let’s get you back on track.</p>
+</main>
+<script>
+(function(){
+ const pages=[
+  {title:"OneKidGaming Home",url:"/",description:"The main OKG website and latest highlights"},
+  {title:"Projects & Products",url:"/products.html",description:"Explore the OKG ecosystem and projects"},
+  {title:"Gaming",url:"/gaming.html",description:"Roblox, games, and gaming initiatives"},
+  {title:"Community",url:"/community.html",description:"Meet the community and find ways to get involved"},
+  {title:"Newsroom",url:"/newsroom.html",description:"Announcements, news, and project updates"},
+  {title:"Christmas 2026",url:"/christmas",description:"The OneKidGaming holiday celebration"},
+  {title:"OKG Careers",url:"https://apply.onekidgaming.com/",description:"Explore opportunities and apply to join the team"}
+ ];
+ const params=new URLSearchParams(location.search);
+ const original=params.get("search")||"";
+ const path=location.pathname;
+ if(!path.startsWith("/404/")&&!path.startsWith("/404.html")&&path!=="/404"){
+  const searched=path.split("/").filter(Boolean).join(" ")||"";
+  location.replace("/404/?search="+encodeURIComponent(searched));return;
+ }
+ const query=document.getElementById("query"),message=document.getElementById("message"),results=document.getElementById("results");
+ query.value=original;
+ if(original)message.textContent='We could not find “'+original+'”. The address may be incorrect, the page may have moved, or it may no longer exist.';
+ function render(){
+  const term=query.value.trim().toLowerCase().replace(/[-_]+/g," ");
+  const words=term.split(/\\s+/).filter(Boolean);
+  const ranked=pages.map(page=>{const text=(page.title+" "+page.url+" "+page.description).toLowerCase();const score=!term?0:text.includes(term)?0:words.some(word=>text.includes(word))?1:5;return {...page,score}}).sort((a,b)=>a.score-b.score).slice(0,5);
+  results.innerHTML=ranked.map(page=>'<a class="result" href="'+page.url+'"><span><b>'+page.title+'</b><small>'+page.description+'</small></span><span aria-hidden="true">↗</span></a>').join("");
+ }
+ document.getElementById("search-button").addEventListener("click",render);
+ query.addEventListener("input",render);
+ query.addEventListener("keydown",event=>{if(event.key==="Enter")render()});
+ render();
+})();
+</script>
+<script defer src="https://wajo.ai/widget/loader.js" data-wajo-widget="a69ec34a-e8ea-446f-9461-e1df8501f06e"></script>
+</body></html>
