@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="Explore every AstraGuard release, version milestone, snapshot codename, release date, and detailed development update.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AstraGuard Version History | OneKidGaming">
+<meta property="og:description" content="Every AstraGuard release, snapshot, and development milestone — all in one place.">
+<link rel="canonical" href="https://onekidgaming.com/astraguard/version/">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/okg.css">
+<script src="/assets/js/okg.js" defer></script>
+<title>AstraGuard Version History | OneKidGaming</title>
+<style>
+:root{--ag-lime:#b6ff5c;--ag-cyan:#56e5e8;--ag-blue:#6d8cff;--ag-red:#ff657c}
+.ag-hero{padding:76px 0 44px;position:relative;overflow:hidden}.ag-hero:after{content:"";position:absolute;right:-120px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(92,255,119,.13),rgba(67,133,255,.08) 38%,transparent 70%);pointer-events:none}
+.ag-crumb{font-size:11px;color:#91a1bb;margin-bottom:22px}.ag-crumb a{color:#b7d9ff}.ag-eyebrow{display:inline-flex;gap:9px;align-items:center;color:#b7ff76;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.ag-eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ag-lime);box-shadow:0 0 14px var(--ag-lime)}
+.ag-hero h1{font:800 clamp(42px,6vw,76px)/1.04 "Manrope",sans-serif;letter-spacing:-4px;margin:18px 0}.ag-gradient{background:linear-gradient(100deg,#eaffd5 0%,#b6ff5c 30%,#56e5e8 70%,#8c9cff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.ag-lead{max-width:760px;color:#aab7cc;font-size:16px;line-height:1.9}.ag-hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.ag-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 0}.ag-stat{border:1px solid rgba(150,183,220,.15);border-radius:16px;background:linear-gradient(145deg,rgba(18,31,48,.9),rgba(10,16,28,.9));padding:17px 18px}.ag-stat strong{display:block;font:800 27px "Manrope";letter-spacing:-1px;color:#f3f8ff}.ag-stat span{font-size:10px;color:#8292ac;text-transform:uppercase;letter-spacing:1.2px}
+.ag-section{padding:42px 0 70px}.ag-section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}.ag-kicker{color:#a8f36b;font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.ag-section h2{font:800 clamp(26px,3vw,38px)/1.15 "Manrope";letter-spacing:-1.5px;margin:7px 0}.ag-sub{font-size:12px;color:#94a4ba;max-width:640px;margin:0}
+.ag-graph{border:1px solid rgba(147,181,221,.16);border-radius:22px;background:linear-gradient(145deg,rgba(15,25,41,.96),rgba(8,14,24,.96));padding:22px 20px 16px;overflow:hidden}.ag-graph-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.ag-graph-top strong{font-size:13px}.ag-graph-top span{font-size:10px;color:#8091a9}.ag-graph svg{display:block;width:100%;height:auto;min-height:190px;overflow:visible}.ag-graph-note{display:flex;flex-wrap:wrap;gap:18px;color:#8d9eb6;font-size:10px;margin-top:6px}.ag-key{display:inline-flex;align-items:center;gap:7px}.ag-key i{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--ag-lime);box-shadow:0 0 10px #b6ff5c66}.ag-key.snapshot i{background:var(--ag-cyan);box-shadow:0 0 10px #56e5e866}
+.ag-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:28px 0 18px}.ag-search{flex:1;min-width:220px;background:#0c1524;border:1px solid rgba(151,184,224,.2);border-radius:12px;padding:12px 14px;color:#f5f8ff;outline:none}.ag-search:focus{border-color:#73cfff;box-shadow:0 0 0 3px #56b7ff19}.ag-filter{background:#0c1524;color:#dce8fa;border:1px solid rgba(151,184,224,.2);border-radius:12px;padding:12px 14px}
+.ag-release-list{display:grid;gap:12px}.ag-release{display:grid;grid-template-columns:135px 1fr;gap:18px;border:1px solid rgba(151,184,224,.15);border-radius:18px;background:linear-gradient(120deg,rgba(15,25,41,.94),rgba(10,16,27,.94));padding:20px;position:relative;overflow:hidden}.ag-release.latest{border-color:rgba(182,255,92,.45);box-shadow:0 0 35px rgba(126,211,72,.07)}.ag-release.latest:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--ag-lime),var(--ag-cyan))}
+.ag-release-meta{border-right:1px solid rgba(151,184,224,.12);padding-right:16px}.ag-version{font:800 20px "Manrope";letter-spacing:-.7px;color:#f2f7ff}.ag-release-date{display:block;color:#8b9bb2;font-size:10px;margin-top:5px}.ag-snapshot{display:inline-flex;margin-top:12px;border:1px solid rgba(86,229,232,.25);background:rgba(86,229,232,.07);color:#83eff0;padding:4px 8px;border-radius:30px;font-size:9px;letter-spacing:.6px}.ag-release-main h3{font:700 17px "Manrope";margin:0 0 7px;letter-spacing:-.3px}.ag-release-main>p{font-size:12px;color:#a3b1c6;line-height:1.8;margin:0}.ag-release details{margin-top:12px;border-top:1px solid rgba(151,184,224,.1);padding-top:10px}.ag-release summary{cursor:pointer;color:#a9d9ff;font-size:11px;font-weight:700;list-style:none}.ag-release summary::-webkit-details-marker{display:none}.ag-release summary:after{content:"＋";float:right;color:#85e8e8}.ag-release details[open] summary:after{content:"−"}.ag-detail{color:#99a9c0;font-size:12px;line-height:1.8;padding-top:8px}.ag-detail ul{margin:8px 0 0;padding-left:18px}.ag-detail li{margin:4px 0}.ag-pill{display:inline-flex;margin-left:8px;vertical-align:middle;border:1px solid rgba(182,255,92,.25);background:rgba(182,255,92,.08);color:#caff9b;border-radius:30px;padding:3px 8px;font-size:8px;letter-spacing:1px;text-transform:uppercase}
+.ag-snapshots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ag-snapshot-card{border:1px solid rgba(86,229,232,.17);border-radius:16px;padding:18px;background:linear-gradient(145deg,rgba(13,28,42,.94),rgba(9,17,29,.94))}.ag-snapshot-card .codename{font:800 18px "Manrope";color:#78eeee}.ag-snapshot-card .snapshot-version{font-size:10px;color:#8d9db4;margin-left:7px}.ag-snapshot-card time{display:block;font-size:10px;color:#8394ac;margin:5px 0 8px}.ag-snapshot-card p{font-size:12px;color:#a4b3c8;line-height:1.8;margin:0}
+.ag-note{border:1px solid rgba(109,140,255,.2);background:rgba(75,102,190,.07);border-radius:14px;padding:15px 17px;color:#9eacc2;font-size:11px;line-height:1.8;margin-top:18px}.ag-footer-cta{margin-top:24px;border:1px solid rgba(182,255,92,.2);border-radius:20px;padding:24px;background:radial-gradient(ellipse at 100% 0%,rgba(98,196,81,.13),transparent 45%),linear-gradient(120deg,#111d2b,#0b1422);display:flex;justify-content:space-between;align-items:center;gap:20px}.ag-footer-cta h3{font:800 21px "Manrope";margin:0 0 5px}.ag-footer-cta p{font-size:12px;color:#9baac0;margin:0}
+@media(max-width:760px){.ag-stats{grid-template-columns:repeat(2,1fr)}.ag-release{grid-template-columns:1fr;gap:10px}.ag-release-meta{border-right:0;border-bottom:1px solid rgba(151,184,224,.12);padding:0 0 12px}.ag-snapshots{grid-template-columns:1fr}.ag-section-head{display:block}.ag-footer-cta{display:block}.ag-footer-cta .btn{margin-top:16px}.ag-hero h1{letter-spacing:-2.5px}.ag-graph{padding:15px 12px}.ag-graph svg{min-height:150px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div data-header></div>
+<main id="main">
+<section class="container ag-hero">
+<div class="ag-crumb"><a href="/">OneKidGaming</a> / <a href="/products.html">Products</a> / AstraGuard / Version history</div>
+<div class="ag-eyebrow">ASTRAGUARD DEVELOPMENT ARCHIVE</div>
+<h1>Every release.<br><span class="ag-gradient">Every little evolution.</span></h1>
+<p class="ag-lead">AstraGuard is built in deliberate milestones. This archive records every public version, the snapshot codenames that capture smaller refinements, when each update was released, and exactly what changed along the way. No mystery changelogs — just a clear record of the work.</p>
+<div class="ag-hero-actions"><a class="btn primary" href="#releases">Explore the release timeline ↘</a><a class="btn secondary" href="https://discord.gg/TfnGAD7rTs" target="_blank" rel="noopener noreferrer">Join the AstraGuard community ↗</a></div>
+<div class="ag-stats">
+<div class="ag-stat"><strong id="stat-version">1.1.17</strong><span>Current version</span></div>
+<div class="ag-stat"><strong id="stat-releases">18</strong><span>Version milestones</span></div>
+<div class="ag-stat"><strong id="stat-snapshots">5</strong><span>Named snapshots</span></div>
+<div class="ag-stat"><strong>Dec 22, 2026</strong><span>Latest release date</span></div>
+</div>
+</section>
+<section class="container ag-section" id="releases">
+<div class="ag-section-head"><div><div class="ag-kicker">The release graph</div><h2>How AstraGuard has evolved</h2><p class="ag-sub">Follow the version sequence from the first bot foundation to the current release. Select a point to jump to its full release notes.</p></div></div>
+<div class="ag-graph">
+<div class="ag-graph-top"><strong>Version progression · 1.1.0 → 1.1.17</strong><span>18 milestones · chronological order</span></div>
+<svg id="release-graph" viewBox="0 0 1000 230" role="img" aria-label="AstraGuard version progression graph from 1.1.0 through 1.1.17">
+<defs><linearGradient id="agLine" x1="0" x2="1"><stop offset="0" stop-color="#b6ff5c"/><stop offset=".55" stop-color="#56e5e8"/><stop offset="1" stop-color="#6d8cff"/></linearGradient><filter id="agGlow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g stroke="#25354a" stroke-width="1"><path d="M42 35H965M42 82H965M42 129H965M42 176H965"/></g>
+<path id="ag-graph-line" d="M42 176 L96 168 L150 160 L204 152 L258 144 L312 136 L366 128 L420 120 L474 112 L528 104 L582 96 L636 88 L690 80 L744 72 L798 64 L852 56 L906 48 L960 40" fill="none" stroke="url(#agLine)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#agGlow)"/>
+<g id="ag-graph-points" fill="#b6ff5c" stroke="#0a1421" stroke-width="3">
+<circle cx="42" cy="176" r="6"/><circle cx="96" cy="168" r="6"/><circle cx="150" cy="160" r="6"/><circle cx="204" cy="152" r="6"/><circle cx="258" cy="144" r="6"/><circle cx="312" cy="136" r="6"/><circle cx="366" cy="128" r="6"/><circle cx="420" cy="120" r="6"/><circle cx="474" cy="112" r="6"/><circle cx="528" cy="104" r="6"/><circle cx="582" cy="96" r="6"/><circle cx="636" cy="88" r="6"/><circle cx="690" cy="80" r="6"/><circle cx="744" cy="72" r="6"/><circle cx="798" cy="64" r="6"/><circle cx="852" cy="56" r="6"/><circle cx="906" cy="48" r="6"/><circle cx="960" cy="40" r="8"/></g>
+<g fill="#8496b0" font-size="10" font-family="DM Sans, sans-serif"><text x="42" y="207">1.1.0</text><text x="258" y="207">1.1.4</text><text x="474" y="207">1.1.8</text><text x="690" y="207">1.1.12</text><text x="906" y="207">1.1.16</text><text x="960" y="25" text-anchor="end" fill="#d8ffac">1.1.17</text></g>
+</svg>
+<div class="ag-graph-note"><span class="ag-key"><i></i> Public version milestone</span><span class="ag-key snapshot"><i></i> Snapshot milestones are documented below</span><span>Graph represents release sequence, not uptime or performance.</span></div>
+</div>
+<div class="ag-toolbar">
+<input class="ag-search" id="release-search" type="search" placeholder="Search versions, features, or commands…" aria-label="Search version history">
+<select class="ag-filter" id="release-filter" aria-label="Filter release history"><option value="all">All releases</option><option value="recent">Latest 6 releases</option><option value="foundation">Foundation &amp; security</option><option value="community">Community &amp; utility</option></select>
+</div>
+<div class="ag-release-list" id="release-list" aria-live="polite"></div>
+</section>
+<section class="container ag-section" id="snapshots">
+<div class="ag-section-head"><div><div class="ag-kicker">The snapshot collection</div><h2>Small changes. Memorable names.</h2><p class="ag-sub">Snapshots are smaller refinements, reliability improvements, documentation updates, and release polish. They do not create a new public version by themselves.</p></div></div>
+<div class="ag-snapshots" id="snapshot-list"></div>
+<div class="ag-note"><strong>About early snapshot records:</strong> Version milestones 1.1.0–1.1.12 were recorded before the named snapshot ledger was introduced. Their release notes are preserved above; no earlier codenames are invented or retroactively assigned. The named snapshot archive begins with <strong>aegis</strong> at version 1.1.13.</div>
+</section>
+<section class="container ag-section">
+<div class="ag-footer-cta"><div><h3>Stay close to the next milestone.</h3><p>Follow development announcements and connect with the AstraGuard community.</p></div><a class="btn primary" href="https://discord.gg/TfnGAD7rTs" target="_blank" rel="noopener noreferrer">Join AstraGuard ↗</a></div>
+</section>
+</main>
+<div data-footer></div>
+<script>
+(function(){
+"use strict";
+var releases=[
+{v:"1.1.0",title:"The AstraGuard foundation",date:"December 22, 2026",group:"foundation",summary:"The initial project structure and Discord bot runtime were established, carrying the HexGuard project forward under the AstraGuard identity.",details:["Created the TypeScript and Node.js project foundation, Discord client startup, event routing, and slash-command deployment workflow.","Introduced the first commands, including /ping and /help, alongside the shared command interface.","Established the central module catalog and registry so features could be enabled and organized consistently as the platform grows.","Defined the long-term architecture for a bot runtime, shared module system, API, dashboard, and persistent server configuration."]},
+{v:"1.1.1",title:"Core moderation commands",date:"December 22, 2026",group:"foundation",summary:"AstraGuard gained its first practical moderation toolkit, with permission-aware commands for common staff actions.",details:["Added /warn, /timeout, /kick, /ban, and /purge.","Commands check the invoking moderator's required Discord permissions and respect the bot's role hierarchy.","Purge skips pinned messages and messages outside Discord's 14-day bulk-delete window.","Warning attempts to notify the affected member by direct message, while tolerating closed DMs."]},
+{v:"1.1.2",title:"Persistent server settings",date:"December 22, 2026",group:"foundation",summary:"PostgreSQL persistence and per-server module controls turned the project from a command prototype into a configurable multi-server bot foundation.",details:["Added a PostgreSQL connection pool and automatic schema initialization.","Introduced guild-specific module settings so server owners can enable or disable supported modules independently.","Added /module list, /module enable, and /module disable workflows.","Added graceful database shutdown and certificate-validated TLS support when configured."]},
+{v:"1.1.3",title:"Moderation case history",date:"December 22, 2026",group:"foundation",summary:"Staff gained a searchable record of moderation actions, stored persistently for each server.",details:["Added the moderation_cases database table and indexes for server and member history.","Introduced /cases with optional member filtering and a configurable result limit.","Case entries include the action, target, moderator, timestamp, and reason.","Database logging is isolated from the moderation action so a case-storage outage does not undo or misreport an already-completed moderation action."]},
+{v:"1.1.4",title:"Automatic moderation",date:"December 22, 2026",group:"foundation",summary:"AstraGuard began detecting and responding to common disruptive message patterns with configurable server rules.",details:["Added filters for rapid message flooding, repeated identical messages, excessive mentions, and Discord invite links.","Added per-server rule configuration through /automod rule and a status view through /automod status.","Added role and permission exemptions for trusted staff.","The first implementation deletes matching messages and can provide a temporary warning and configured log entry. It requires Message Content intent and Manage Messages permission."]},
+{v:"1.1.5",title:"Welcome & goodbye messages",date:"December 22, 2026",group:"community",summary:"Servers can greet new members and acknowledge departures with customizable messages.",details:["Added /welcome join, /welcome leave, /welcome status, and /welcome disable.","Supports message placeholders for the member, username, server name, and member count.","Stores configuration per server in PostgreSQL.","Requires the Guild Members privileged intent and appropriate access to the configured destination channel."]},
+{v:"1.1.6",title:"Automatic role assignment",date:"December 22, 2026",group:"community",summary:"New members can receive server-configured roles automatically when they join.",details:["Added /autoroles add, /autoroles remove, /autoroles list, and /autoroles clear.","Stores role assignments per server.","Checks that the bot can manage roles and that configured roles are below the bot's highest role.","Uses the Guild Members privileged intent to process member joins."]},
+{v:"1.1.7",title:"Server action logs",date:"December 22, 2026",group:"foundation",summary:"AstraGuard added a central event trail to help staff understand important changes and member activity.",details:["Added /actionlog set, /actionlog status, and /actionlog disable.","Logs supported message edits and deletions, member joins and leaves, bans and unbans, channel and role creation/deletion, and member role updates.","Configuration is stored per server and requires access to the selected log channel.","The event logger is designed to make administrative activity easier to review."]},
+{v:"1.1.8",title:"Self-service reaction roles",date:"December 22, 2026",group:"community",summary:"Members can add or remove approved roles by pressing a button on a configured message.",details:["Added /reactionrole create, /reactionrole list, and /reactionrole remove.","Button configuration is stored in PostgreSQL and validated against the original message and role IDs.","Checks that the role still exists, is not managed, and is below the bot's highest role.","Requires Manage Server for setup and Manage Roles for the bot."]},
+{v:"1.1.9",title:"Reversible channel lockdown",date:"December 22, 2026",group:"foundation",summary:"Staff gained a controlled way to restrict @everyone from sending messages in a selected text channel, with exact permission restoration.",details:["Added /lockdown lock, /lockdown unlock, and /lockdown status.","Saves the original @everyone Send Messages permission value before applying the lockdown.","Unlock restores the saved value instead of guessing what the previous permission was.","Requires Manage Channels and persistent PostgreSQL storage; this release is channel-specific and does not lock joins, invites, or other roles."]},
+{v:"1.1.10",title:"Configurable channel slowmode",date:"December 22, 2026",group:"foundation",summary:"Moderators can apply, clear, and inspect channel slowmode settings using AstraGuard commands.",details:["Added /slowmode set, /slowmode clear, and /slowmode status.","Uses Discord's native channel slowmode setting.","Provides a consistent moderation workflow for slowing busy conversations without requiring a full channel lockdown."]},
+{v:"1.1.11",title:"Join-velocity anti-raid alerts",date:"December 22, 2026",group:"foundation",summary:"AstraGuard can detect unusually fast member joins and alert staff when configured thresholds are crossed.",details:["Added configurable join-count thresholds and observation windows.","Added staff alert routing for detected join spikes.","Uses member-join events and requires the Guild Members privileged intent.","This release is alert-focused: it does not automatically kick or ban members based only on join velocity."]},
+{v:"1.1.12",title:"Configurable autoresponders",date:"December 22, 2026",group:"community",summary:"Server managers can define keyword and phrase triggers that receive consistent automatic replies.",details:["Added /autoresponder add, /autoresponder remove, /autoresponder list, and /autoresponder clear.","Supports case-insensitive phrase matching, per-user cooldowns, and safe placeholders such as {user}, {username}, and {server}.","Longer triggers are checked first to reduce accidental matches against shorter phrases.","Response mentions are restricted so configured text cannot unexpectedly ping everyone or large groups."]},
+{v:"1.1.13",title:"AFK status and notifications",date:"December 22, 2026",group:"community",snapshot:"aegis",summary:"Members can set an away status and receive helpful notices when mentioned or when they return.",details:["Added /afk set and /afk clear for server-specific away messages.","Notifies members when they mention someone who is marked AFK.","Announces when a member with an AFK status returns and clears the status.","The aegis snapshot also introduced the formal version-tracking ledger and reconciled the initial milestone history."]},
+{v:"1.1.14",title:"Native Discord polls",date:"December 22, 2026",group:"community",snapshot:"vanguard",summary:"AstraGuard can publish native Discord polls, allowing Discord to handle voting and results directly.",details:["Added /poll create with 2–10 unique answer options.","Supports a configurable duration, optional multi-select, and an optional destination channel.","Checks that the bot can view and send messages in the destination channel.","The vanguard snapshot recorded the poll implementation and its validation and permission safeguards."]},
+{v:"1.1.15",title:"Reaction-threshold Starboard",date:"December 22, 2026",group:"community",snapshot:"beacon",summary:"Popular messages can be highlighted in a dedicated channel after reaching a server-configured reaction threshold.",details:["Added /starboard set, /starboard status, and /starboard disable.","Posts a source link, author, message text, and the first image attachment when available.","Stores per-server configuration and tracks already-published source messages to reduce duplicates.","The beacon snapshot captured the reaction-event engine, command setup, and gateway partial support."]},
+{v:"1.1.16",title:"Persistent giveaways",date:"December 22, 2026",group:"community",snapshot:"firefly",summary:"Servers can run button-entry giveaways that remain tracked across bot restarts, finish on schedule, and support winner rerolls.",details:["Added /giveaway create, /giveaway end, /giveaway reroll, and /giveaway list.","Stores giveaway records, entrants, deadlines, and winner IDs in PostgreSQL.","A scheduler checks for due giveaways and selects winners using Node.js cryptographic random selection.","Entry buttons are validated against the correct server and original giveaway message; completed giveaways have their entry button disabled.","The firefly snapshot documented the persistent giveaway system and aligned the public version history."]},
+{v:"1.1.17",title:"Persistent channel Auto Delete",date:"December 22, 2026",group:"foundation",snapshot:"starfall",latest:true,summary:"Server managers can configure channel-specific message cleanup, with scheduled deletions safely queued in PostgreSQL and recovered after a bot restart.",details:["Added /autodelete set, /autodelete clear, and /autodelete list to configure cleanup delays for individual text channels.","Each matching message is recorded as a scheduled deletion job, so pending cleanups survive bot restarts rather than relying only on in-memory timers.","The worker processes due jobs in small batches and retries temporary failures with a bounded retry count.","Pinned messages, bot messages, and webhook messages are excluded from automatic cleanup.","The starfall snapshot records the Auto Delete release, its persistent job queue, and the public version-history page."]}
+];
+var snapshots=[
+{n:"aegis",v:"1.1.13",date:"December 22, 2026",desc:"Introduced formal version tracking, reconciled the initial feature history, and aligned package metadata and project documentation."},
+{n:"vanguard",v:"1.1.14",date:"December 22, 2026",desc:"Added native Discord poll creation with answer validation, duration limits, multi-select support, and destination-channel permission checks."},
+{n:"beacon",v:"1.1.15",date:"December 22, 2026",desc:"Added reaction-threshold community highlights, per-server Starboard configuration, and reaction-event support."},
+{n:"firefly",v:"1.1.16",date:"December 22, 2026",desc:"Added persistent giveaways, interactive entries, scheduled endings, random winner selection, and rerolls; aligned release documentation."},
+{n:"starfall",v:"1.1.17",date:"December 22, 2026",desc:"Introduced persistent Auto Delete scheduling, bounded retry handling, and this public, searchable release and snapshot archive."}
+];
+var list=document.getElementById("release-list");
+var snapList=document.getElementById("snapshot-list");
+function node(tag,cls,txt){var el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
+function renderReleases(){
+ var q=document.getElementById("release-search").value.trim().toLowerCase();
+ var filter=document.getElementById("release-filter").value;
+ list.innerHTML="";
+ var shown=releases.filter(function(r,i){
+  var text=[r.v,r.title,r.summary,r.group,r.snapshot||"",r.details.join(" ")].join(" ").toLowerCase();
+  if(q&&!text.includes(q))return false;
+  if(filter==="recent"&&i<releases.length-6)return false;
+  if(filter==="foundation"&&r.group!=="foundation")return false;
+  if(filter==="community"&&r.group!=="community")return false;
+  return true;
+ });
+ if(!shown.length){list.appendChild(node("p","ag-sub","No releases match that search. Try another term."));return;}
+ shown.slice().reverse().forEach(function(r){
+  var card=node("article","ag-release"+(r.latest?" latest":""));card.id="v-"+r.v.replaceAll(".","-");
+  var meta=node("div","ag-release-meta");meta.appendChild(node("div","ag-version",r.v));meta.appendChild(node("time","ag-release-date",r.date));
+  if(r.snapshot)meta.appendChild(node("span","ag-snapshot","✦ "+r.snapshot));
+  var main=node("div","ag-release-main");var h=node("h3","",r.title);
+  if(r.latest)h.appendChild(node("span","ag-pill","Current"));
+  main.appendChild(h);main.appendChild(node("p","",r.summary));
+  var details=node("details");var summary=node("summary","","Read the detailed release notes");
+  var body=node("div","ag-detail");body.appendChild(node("p","","What changed in "+r.v+":"));
+  var ul=node("ul");r.details.forEach(function(d){ul.appendChild(node("li","",d));});body.appendChild(ul);
+  details.appendChild(summary);details.appendChild(body);main.appendChild(details);
+  card.appendChild(meta);card.appendChild(main);list.appendChild(card);
+ });
+}
+function renderSnapshots(){
+ snapshots.forEach(function(s){var card=node("article","ag-snapshot-card");var line=node("div");line.appendChild(node("span","codename",s.n));line.appendChild(node("span","snapshot-version",s.v));card.appendChild(line);card.appendChild(node("time","",s.date));card.appendChild(node("p","",s.desc));snapList.appendChild(card);});
+}
+document.getElementById("release-search").addEventListener("input",renderReleases);
+document.getElementById("release-filter").addEventListener("change",renderReleases);
+renderReleases();renderSnapshots();
+})();
+</script>
+</body>
+</html>
